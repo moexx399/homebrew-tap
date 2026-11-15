@@ -2,27 +2,27 @@
 class GolfSimulatorLauncher < Formula
   desc "Full-screen, touch-friendly menu for booting golf simulators"
   homepage "https://github.com/moexx399/golf_simulator_launcher"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "tesseract"
 
   on_macos do
     on_arm do
-      url "https://github.com/moexx399/golf_simulator_launcher/releases/download/v0.1.0/golf_simulator_launcher-macos-arm64.tar.gz"
-      sha256 "27254542c4e6d9b031636d5880166fd6348f5155797a058c97cfa6447ededf58"
+      url "https://github.com/moexx399/golf_simulator_launcher/releases/download/v0.2.0/golf_simulator_launcher-macos-arm64.tar.gz"
+      sha256 "f04d8ea15a7e6dd42fc034ccf1ab43dca177f0ae1a909b95e5997e0475f4deed"
     end
     on_intel do
-      url "https://github.com/moexx399/golf_simulator_launcher/releases/download/v0.1.0/golf_simulator_launcher-macos-x64.tar.gz"
-      sha256 "b7b734097159b872e8d6cec9d81f7c6128072151d47c2104d0e77f4eb0a0ff0f"
+      url "https://github.com/moexx399/golf_simulator_launcher/releases/download/v0.2.0/golf_simulator_launcher-macos-x64.tar.gz"
+      sha256 "be78ad88d71701af33f57965b02ef1dcd655ed2ad4857949cdd5daf513836115"
     end
     depends_on "cliclick"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/moexx399/golf_simulator_launcher/releases/download/v0.1.0/golf_simulator_launcher-linux-x64.tar.gz"
-      sha256 "96cb00a2ce79b3d03d6fe9031572a4be72b1766c984bf386d52508c9e7fb55c0"
+      url "https://github.com/moexx399/golf_simulator_launcher/releases/download/v0.2.0/golf_simulator_launcher-linux-x64.tar.gz"
+      sha256 "295a33ab0e1a1e88e0195d2f92aba0b9a9cb413d8ebf6174f43e0da36c73f123"
     end
     depends_on "imagemagick"
     depends_on "xdotool"
