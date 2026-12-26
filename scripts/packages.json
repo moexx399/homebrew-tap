@@ -1,0 +1,58 @@
+{
+  "vaultctx": {
+    "repo": "moexx399/vaultctx",
+    "checksums": true,
+    "attested_by": ".github/workflows/release.yml",
+    "file": "Casks/vaultctx.rb",
+    "assets": [
+      "vaultctx_{version}_darwin_arm64.tar.gz",
+      "vaultctx_{version}_darwin_amd64.tar.gz",
+      "vaultctx_{version}_linux_arm64.tar.gz",
+      "vaultctx_{version}_linux_amd64.tar.gz"
+    ]
+  },
+  "vaultui": {
+    "repo": "moexx399/vaultui",
+    "checksums": true,
+    "attested_by": ".github/workflows/release.yml",
+    "file": "Casks/vaultui.rb",
+    "assets": [
+      "vaultui_{version}_darwin_arm64.tar.gz",
+      "vaultui_{version}_darwin_amd64.tar.gz",
+      "vaultui_{version}_linux_arm64.tar.gz",
+      "vaultui_{version}_linux_amd64.tar.gz"
+    ]
+  },
+  "infi9": {
+    "repo": "moexx399/infi9",
+    "checksums": true,
+    "file": "Casks/infi9.rb",
+    "assets": [
+      "infi9_{version}_darwin_arm64.tar.gz",
+      "infi9_{version}_darwin_amd64.tar.gz",
+      "infi9_{version}_linux_arm64.tar.gz",
+      "infi9_{version}_linux_amd64.tar.gz"
+    ]
+  },
+  "ghstat": {
+    "repo": "moexx399/ghstat",
+    "checksums": true,
+    "file": "Casks/ghstat.rb",
+    "assets": [
+      "ghstat_{version}_darwin_arm64.tar.gz",
+      "ghstat_{version}_darwin_amd64.tar.gz",
+      "ghstat_{version}_linux_arm64.tar.gz",
+      "ghstat_{version}_linux_amd64.tar.gz"
+    ]
+  },
+  "square_impact": {
+    "repo": "moexx399/square_impact",
+    "checksums": false,
+    "file": "Formula/square_impact.rb",
+    "assets": [
+      "square_impact-macos-arm64.zip",
+      "square_impact-macos-x64.zip",
+      "square_impact-linux-x64.zip"
+    ]
+  }
+}
