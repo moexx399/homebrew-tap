@@ -26,6 +26,8 @@
   "infi9": {
     "repo": "moexx399/infi9",
     "checksums": true,
+    "attested_by": ".github/workflows/release.yml",
+    "unattested": "0.6.2",
     "file": "Casks/infi9.rb",
     "assets": [
       "infi9_{version}_darwin_arm64.tar.gz",
@@ -37,6 +39,8 @@
   "ghstat": {
     "repo": "moexx399/ghstat",
     "checksums": true,
+    "attested_by": ".github/workflows/release.yml",
+    "unattested": "1.2.1",
     "file": "Casks/ghstat.rb",
     "assets": [
       "ghstat_{version}_darwin_arm64.tar.gz",
@@ -47,7 +51,9 @@
   },
   "square_impact": {
     "repo": "moexx399/square_impact",
-    "checksums": false,
+    "checksums": true,
+    "attested_by": ".github/workflows/build-exe.yml",
+    "unattested": "0.19.1",
     "file": "Formula/square_impact.rb",
     "assets": [
       "square_impact-macos-arm64.zip",
