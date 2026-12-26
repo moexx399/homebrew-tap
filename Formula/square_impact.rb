@@ -2,24 +2,24 @@
 class SquareImpact < Formula
   desc "Instant high-speed replays from the Square Omni launch monitor's own cameras"
   homepage "https://github.com/moexx399/square_impact"
-  version "0.19.1"
+  version "0.19.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/moexx399/square_impact/releases/download/v0.19.1/square_impact-macos-arm64.zip"
-      sha256 "7fd71db6a55720271fe5cd888e2b0e7d4c288381d2768d8fc6ea4917bd5d61f4"
+      url "https://github.com/moexx399/square_impact/releases/download/v0.19.2/square_impact-macos-arm64.zip"
+      sha256 "461c037bf82cbfe29c433b89c6f1831a9c46c55ce06fa18110b3a75e18bda8ca"
     end
     on_intel do
-      url "https://github.com/moexx399/square_impact/releases/download/v0.19.1/square_impact-macos-x64.zip"
-      sha256 "33fd9153f2ab1ed63c07759998dab9c0e6b124808a935d344cdddd5b5dcb4208"
+      url "https://github.com/moexx399/square_impact/releases/download/v0.19.2/square_impact-macos-x64.zip"
+      sha256 "2a000069228fcdb8008972daec69a63b6ce03ca155d599d81f37943742d70d21"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/moexx399/square_impact/releases/download/v0.19.1/square_impact-linux-x64.zip"
-      sha256 "559a971bb8e98fd0480d12abf5aba592ddb7f52c0b0899a4745e210f7cc7cf07"
+      url "https://github.com/moexx399/square_impact/releases/download/v0.19.2/square_impact-linux-x64.zip"
+      sha256 "bc16c7cefde0b2af569badee6ecbe420613a9ec2e8f9c4cfaea524f3baa72578"
     end
   end
 
