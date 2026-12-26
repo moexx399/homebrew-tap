@@ -20,8 +20,11 @@ if [ -f "Casks/$tool.rb" ]; then kind=--cask; else kind=--formula; fi
 brew trust "$kind" "moexx399/tap/$tool"
 if [ "$tool" = vaultui ]; then brew trust --cask moexx399/tap/vaultctx; fi   # its dependency
 
-brew style "$tap/$(ls Casks/"$tool.rb" Formula/"$tool.rb" 2>/dev/null)"
-brew audit "$kind" --strict "moexx399/tap/$tool"
+# Style only warns: an update can't change the lines it complains about, and a new
+# rule in Homebrew shouldn't hold back a release.
+file=$(ls Casks/"$tool.rb" Formula/"$tool.rb" 2>/dev/null || true)
+brew style "$tap/$file" || echo "::warning title=$tool::brew style has complaints about $file"
+brew audit "$kind" --strict --skip-style "moexx399/tap/$tool"
 brew install "$kind" "moexx399/tap/$tool"   # checks the SHA-256
 
 case $tool in
