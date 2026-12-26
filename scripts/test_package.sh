@@ -24,7 +24,11 @@ if [ "$tool" = vaultui ]; then brew trust --cask moexx399/tap/vaultctx; fi   # i
 # rule in Homebrew shouldn't hold back a release.
 file=$(ls Casks/"$tool.rb" Formula/"$tool.rb" 2>/dev/null || true)
 brew style "$tap/$file" || echo "::warning title=$tool::brew style has complaints about $file"
-brew audit "$kind" --strict --skip-style "moexx399/tap/$tool"
+# The formula's version line repeats the one in its URLs, which brew calls redundant,
+# but the updater needs it.
+skip=()
+if [ "$kind" = --formula ]; then skip=(--except=version); fi
+brew audit "$kind" --strict --skip-style ${skip[@]+"${skip[@]}"} "moexx399/tap/$tool"
 brew install "$kind" "moexx399/tap/$tool"   # checks the SHA-256
 
 case $tool in
