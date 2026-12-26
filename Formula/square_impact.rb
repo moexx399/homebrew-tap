@@ -1,4 +1,4 @@
-# Generated for each release by packaging/homebrew/formula.py in moexx399/square_impact: edits are overwritten.
+# The update packages workflow changes only the version, URLs and hashes.
 class SquareImpact < Formula
   desc "Instant high-speed replays from the Square Omni launch monitor's own cameras"
   homepage "https://github.com/moexx399/square_impact"
